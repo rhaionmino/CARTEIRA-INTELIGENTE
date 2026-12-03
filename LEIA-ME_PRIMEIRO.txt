@@ -1,0 +1,84 @@
+# Carteira Inteligente — aplicativo Streamlit
+
+Esta pasta contém uma primeira versão do aplicativo visual. Ela usa dinheiro fictício e não faz operações reais.
+
+## O que há na pasta
+
+- `app.py`: aplicativo. Você não precisa editar este arquivo.
+- `requirements.txt`: lista das bibliotecas que o Streamlit instalará automaticamente.
+- `assets/carteira_banner.png`: imagem de apresentação.
+
+## Como publicar sem escrever código
+
+### 1. Baixe e extraia
+
+Baixe o arquivo ZIP recebido no ChatGPT e extraia a pasta `carteira_inteligente_streamlit` no seu computador. Não altere os nomes dos arquivos.
+
+### 2. Crie uma conta no GitHub
+
+1. Acesse https://github.com/signup e crie uma conta gratuita.
+2. Confirme seu e-mail.
+3. Entre no GitHub.
+
+### 3. Crie um repositório
+
+1. Clique em `New repository` (ou acesse https://github.com/new).
+2. Dê o nome `carteira-inteligente`.
+3. Escolha `Private` se quiser manter os arquivos privados, ou `Public` se preferir.
+4. Clique em `Create repository`.
+
+### 4. Envie os arquivos
+
+1. Dentro do repositório, clique em `Add file` → `Upload files`.
+2. Arraste os arquivos `app.py` e `requirements.txt` para a área de envio.
+3. Arraste também a pasta `assets` inteira, com `carteira_banner.png` dentro dela.
+4. Clique em `Commit changes`.
+
+No repositório, a estrutura deve ficar exatamente assim:
+
+```text
+carteira-inteligente/
+├── app.py
+├── requirements.txt
+└── assets/
+    └── carteira_banner.png
+```
+
+A pasta `assets` e a imagem precisam manter esse nome e essa localização. Não envie apenas o arquivo ZIP fechado.
+
+### 5. Publique no Streamlit
+
+1. Acesse https://share.streamlit.io/ .
+2. Clique em `Continue with GitHub` e autorize a conexão.
+3. Clique em `Create app` → `Deploy a public app` (ou opção equivalente disponível na sua conta).
+4. Escolha o repositório `carteira-inteligente`.
+5. Branch: `main`.
+6. Main file path: `app.py`.
+7. Clique em `Deploy`.
+
+O Streamlit instala automaticamente as bibliotecas listadas em `requirements.txt`. Quando o processo terminar, ele mostrará o endereço do aplicativo.
+
+## Como usar o aplicativo
+
+1. Defina o capital fictício (padrão R$ 30.000).
+2. Filtre e selecione os investimentos.
+3. Escolha divisão igualitária ou informe o percentual de cada ativo.
+4. Clique em `SIMULAR MINHA CARTEIRA`.
+5. Consulte gráficos, curva histórica, diagnóstico e exporte os resultados.
+
+## Observações importantes
+
+- Não é necessário fornecer chave BRAPI.
+- Yahoo Finance/yfinance é uma fonte não oficial e pode falhar ou não oferecer histórico para algum ticker.
+- CDI é obtido da série diária 12 do Banco Central.
+- Os títulos do Tesouro são obtidos do conjunto público do Tesouro Transparente; o aplicativo pode demorar mais na primeira consulta.
+- O catálogo de ativos é inicial e não representa a totalidade do mercado.
+- A ferramenta é educativa, usa apenas dinheiro fictício e não garante rentabilidade.
+- Antes de compartilhar o link, teste o aplicativo e confira se os dados reais das fontes estão carregando corretamente.
+
+## Problemas comuns
+
+- **`No module named ...`**: confira se `requirements.txt` está na raiz do repositório.
+- **Imagem não aparece**: confira se a imagem está em `assets/carteira_banner.png`.
+- **Ativo sem histórico**: retire esse ativo e tente novamente; não substitua dados ausentes por dados inventados.
+- **Aplicativo não inicia**: abra `Manage app` → `Logs` no Streamlit e consulte a mensagem.
